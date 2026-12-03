@@ -30,6 +30,9 @@ Running `simulation.py` outputs a 7-day conservation summary and exports `sensor
 * **Total Water Consumed:** 2,306.15 Litres
 * **Unoccupied Standby Load:** 9.77 kWh (11.7% of total energy)
 * **Peak-Hour Energy Share:** 56.14 kWh (67.3% of total energy)
+* ### Hourly Energy & Water Demand Profile
+![Household Energy and Water Consumption Profile](resource_efficiency_analysis.png)
+
 
 ## Author
 **Awura Ama Safo**  
