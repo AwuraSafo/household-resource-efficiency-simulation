@@ -3,7 +3,7 @@
 An event-driven Python simulation that generates, validates, and analyses household environmental sensor telemetry to evaluate energy and water conservation patterns and inform behavioural sustainability interventions.
 
 ## Overview
-Urban households face significant resource inefficiencies from unoccupied standby ("phantom") power loads and peak-hour consumption spikes. This project models 7 days (168 hours) of hourly household sensor data—including occupancy states, ambient temperature, relative humidity, electricity usage (kWh), and water consumption (litres)—while enforcing automated data-integrity checks against corrupted telemetry feeds.
+Urban households face significant resource inefficiencies from unoccupied standby ("phantom") power loads and peak-hour consumption spikes. This project models 7 days (168 hours) of hourly household sensor data including occupancy states, ambient temperature, relative humidity, electricity usage (kWh), and water consumption (litres) while enforcing automated data-integrity checks against corrupted telemetry feeds.
 
 ## Key Features
 * **Event-Driven Sensor Telemetry (`simulation.py`):** Simulates hourly household environmental and resource metrics across occupied, unoccupied, and peak-demand windows.
